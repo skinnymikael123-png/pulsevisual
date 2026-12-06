@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "pulsevisual",
+  "version": "${version}",
+  "name": "Pulse Visuals",
+  "description": "Client-side visuals: HUD, custom crosshair, swing animations, particles and world tweaks.",
+  "authors": ["PulseVisuals"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["dev.pulsevisual.PulseVisual"]
+  },
+  "mixins": [
+    { "config": "pulsevisual.mixins.json", "environment": "client" }
+  ],
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
